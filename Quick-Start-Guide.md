@@ -49,7 +49,7 @@ We'll be going over how to download and install `WheelsTrainer` along with the b
 
 ![WheelsTrainer Main Window at launch](https://github.com/FooChilde/WheelsTrainer/blob/main/WTInstallGuide/wt1.PNG?raw=true)
 
-From the top menu's `Options` tab, open the `Settings` window. First, you'll need to choose your controller type. For OSC-Compatible controllers, you'll need to make sure the IP Address and Port match the same settings from your OSC server in IW-OSC. You should also find a brief overview of the app's OSC behavior. Click the `Save Settings` button to accept and return to the main window.
+From the top menu's `Options` tab, open the `Settings` window. First, you'll need to choose your controller type. For OSC-Compatible controllers, you'll need to make sure the `IP Address` and `Port` match the same settings from your OSC server in IW-OSC. You should also find a brief overview of the app's OSC behavior. Click the `Save Settings` button to accept and return to the main window.
 
 ![OSC Server Settings window](https://github.com/FooChilde/WheelsTrainer/blob/main/WTInstallGuide/settings-osc.PNG?raw=true)
 
