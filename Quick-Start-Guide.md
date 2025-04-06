@@ -17,6 +17,7 @@ We'll be going over how to download and install `WheelsTrainer` along with the b
 
 ### Downloading IW-OSC
 [NOTE: For those with Mouse-Style controllers, you may skip this step.]
+
 5. On the NODO Film Systems website, you can find a download page for the [IW-OSC Companion App](https://nodo.film/iw-osc). This will convert our inputs from the Inertia Wheels into Open Sound Control messages for `WheelsTrainer`. Download the appropriate version for your operating system.
 
 ![NODO IW-OSC Download page](https://github.com/FooChilde/WheelsTrainer/blob/main/WTInstallGuide/nodo-iw-osc.PNG?raw=true)
@@ -24,6 +25,7 @@ We'll be going over how to download and install `WheelsTrainer` along with the b
 ## Usage
 ### Configuring the NODO Inertia Wheels
 [NOTE: For those with Mouse-Style controllers, you may skip this section.]
+
 6. Next, you'll need to start up our OSC server. Make sure your NODO Inertia Wheels are powered up and that they are in the correct mode by navigating to `MENU > Output > Remote Head > IW-OSC`. Ensure the Inertia Wheels Wireless Receiver is plugged in to one of your computer's USB ports. If this is your first time connecting the Wireless Receiver to your computer, you may need to install the correct drivers, which you can find [here](https://nodo.film/driver).
 
 7. Open the IW-OSC Companion App and select the appropriate Serial Port for your Wireless Receiver.
