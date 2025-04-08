@@ -13,7 +13,7 @@ We'll be going over how to download and install `WheelsTrainer` along with the b
 ![Releases page](https://github.com/FooChilde/WheelsTrainer/blob/main/WTInstallGuide/release.PNG?raw=true)
 
 ### Installing WheelsTrainer
-4. Follow the app's installation steps. After `WheelsTrainer` is installed, you can find it in the Start Menu or as a shortcut on the Desktop for Windows. For macOS, you can find `WheelsTrainer` in your Applications folder.
+4. Follow the app's installation steps. After `WheelsTrainer` is installed, you can find it in the Start Menu or as a shortcut on the Desktop for Windows. For macOS, you can find `WheelsTrainer` in your Applications folder. Then, right-click on the Applications folder, select "New Terminal at Folder" and enter the command `xattr -c /applications/wheelstrainer.app`. This writes an attribute to the downloaded copy of the app that allows it to bypass gatekeeper and open despite it not containing an Apple Developer Certificate.
 
 ### Downloading IW-OSC
 [NOTE: For those with Mouse-Style controllers, you may skip this step.]
