@@ -6,11 +6,7 @@ We'll be going over how to download and install `WheelsTrainer` along with the b
 
 2. On the right side of the repository page, under the `About` section, you can navigate to the page for the latest [release](https://github.com/FooChilde/WheelsTrainer/releases).
 
-![GitHub WheelsTrainer repo main branch page](https://github.com/FooChilde/WheelsTrainer/blob/main/WTInstallGuide/git-main.PNG?raw=true)
-
 3. On the latest release page, in the list of `Assets`, you can download the binary (.exe/.dmg) for your operating system. Please select the appropriate file for your Windows 64-bit or macOS 64-bit environment.
-
-![Releases page](https://github.com/FooChilde/WheelsTrainer/blob/main/WTInstallGuide/release.PNG?raw=true)
 
 ### Installing WheelsTrainer
 4. Follow the app's installation steps. After `WheelsTrainer` is installed, you can find it in the Start Menu or as a shortcut on the Desktop for Windows. For macOS, you can find `WheelsTrainer` in your Applications folder. Then, right-click on the Applications folder, select "New Terminal at Folder" and enter the command `xattr -c /applications/wheelstrainer.app`. This writes an attribute to the downloaded copy of the app that allows it to bypass gatekeeper and open despite it not containing an Apple Developer Certificate.
